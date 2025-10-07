@@ -25,7 +25,7 @@
 
 [leafy-repo]: https://github.com/innerecho/api
 [link1]: https://ohgnoy-digitalgarden.vercel.app/project/setting/Home%20Server/Ubuntu%20Server%20%EC%84%A4%EC%B9%98/
-[link2]: https://ohgnoy-digitalgarden.vercel.app/project/setting/Docker/Docker/
+[link2]: https://ohgnoy-digitalgarden.vercel.app/project/setting/Home%20Server/Docker/Docker/
 [link3]: https://ohgnoy-digitalgarden.vercel.app/project/setting/Github%20Actions/Github%20Actions/
 [iac-repo]: https://github.com/yonghobae/htcondor-cluster-automation
 [blog-repo]: https://github.com/yonghobae/backend.ohgnoy
