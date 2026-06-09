@@ -1,38 +1,86 @@
-### 👋 안녕하세요! 안정적인 시스템을 구축하는 엔지니어, 배용호입니다.
+# 👋 Backend & AI Agent Developer, 배용호입니다.
 
-저는 기술을 통해 현실의 문제를 해결하고, 보이지 않는 곳에서 서비스의 안정성을 책임지는 인프라 엔지니어링에 큰 매력을 느끼고 있습니다. 특히 복잡한 시스템을 단순하고 효율적으로 개선하는 과정에서 즐거움을 얻습니다.
+데이터를 기반으로 성능 병목을 찾고 개선하는 백엔드 개발자입니다.  
+Node.js/TypeScript와 Spring Boot 기반 서버를 개발하며, 비동기 처리, 캐싱, WebSocket 안정화, Docker 기반 배포 자동화 경험이 있습니다.
 
-<br>
-
-### 🛠️ Tech Stack & Skills
-
-- **Infra & DevOps:** Linux(Ubuntu), Docker, Docker Compose, Nginx, Ansible, Vagrant, GitHub Actions
-- **Backend:** Node.js, Express, TypeScript, Java, Spring Boot
-- **Database:** MySQL (Sequelize)
-- **Cloud:** AWS, Naver Cloud Platform (학습 및 개인 프로젝트 사용 경험)
-- **Collaboration:** Git, Slack, Notion
+최근에는 LangChain, Spring AI, Vector DB, Prometheus/Grafana를 활용해  
+AI Agent가 실제 서비스와 운영 환경에서 안정적으로 동작하는 백엔드 구조를 설계하고 있습니다.
 
 <br>
 
-### 🚀 Featured Projects
+## 🔍 Focus
 
-| Project | Description | Links |
+- AI Agent / RAG / Function Calling 기반 백엔드 구조 설계
+- WebSocket, 캐싱, 비동기 처리를 활용한 성능 최적화
+- Prometheus, Grafana, Loki 기반 관측 가능성
+- Docker, Nginx, GitHub Actions 기반 배포 자동화
+
+<br>
+
+## 🛠️ Tech Stack
+
+- **Backend:** Node.js, TypeScript, Express, Java, Spring Boot
+- **AI / Agent:** LangChain, Spring AI, Gemini API, Function Calling, RAG
+- **Data:** MySQL, Redis, PGVector, Upstash Vector DB
+- **Infra & Observability:** Docker, Docker Compose, Nginx, GitHub Actions, Prometheus, Grafana, Loki
+- **Collaboration:** Git, GitHub, Slack, Notion
+
+<br>
+
+## 📌 Highlights
+
+- ChatService 평균 응답 시간 **1954ms → 1601ms** 개선
+- SafetyModerator 최적화로 평균 응답 시간 **3970ms → 2910ms** 단축
+- 장기 대화 메모리 구조 개선으로 500턴 기준 토큰 사용량 **63% 절감**
+- Docker 이미지 크기 **728MB → 323MB** 감소
+- Docker 재빌드 시간 **83초 → 1.2초** 단축
+
+<br>
+
+## 🚀 Featured Projects
+
+| Project | Description | Key Contributions |
 | :--- | :--- | :--- |
-| 🌿 **leafy - AR 반려식물 교감 시스템 (Backend)** | TypeScript 기반 Node.js 서버로, OpenAI 챗봇, STT/TTS, 실시간 감정 분석 등 복합적인 기능을 제공하는 팀 프로젝트의 백엔드를 총괄했습니다. | [Repository][leafy-repo] |
-| 💻 **개인 홈서버 구축 및 DevOps 파이프라인 자동화** | 낡은 노트북에 **Ubuntu Server**를 설치하고, **Docker**로 서비스를 컨테이너화했으며, **GitHub Actions**로 CI/CD를 구축한 전 과정을 기록한 시리즈입니다. | [서버 구축기][link1]<br>[Docker 적용기][link2]<br>[CI/CD 자동화][link3] |
-| 🤖 **HTCondor 클러스터 자동 구축 (IaC)** | IaC(Infrastructure as Code) 개념을 적용하여, Vagrant와 Ansible로 명령어 하나로 분산 컴퓨팅 클러스터를 자동으로 구축한 경험입니다. | [Repository][iac-repo] |
-| ☕ **블로그 백엔드 시스템 (ohgnoy)** | Node.js, Express, Sequelize를 사용하여 JWT 기반 인증, 게시글/댓글 CRUD 등 블로그의 핵심 기능을 구현한 개인 프로젝트입니다. | [Repository][blog-repo] |
-
-[leafy-repo]: https://github.com/innerecho/api
-[link1]: https://ohgnoy-digitalgarden.vercel.app/project/setting/Home%20Server/Ubuntu%20Server%20%EC%84%A4%EC%B9%98/
-[link2]: https://ohgnoy-digitalgarden.vercel.app/project/setting/Home%20Server/Docker/Docker/
-[link3]: https://ohgnoy-digitalgarden.vercel.app/project/setting/Github%20Actions/Github%20Actions/
-[iac-repo]: https://github.com/yonghobae/htcondor-cluster-automation
-[blog-repo]: https://github.com/yonghobae/backend.ohgnoy
+| 🌿 **Leafy – AI 정서 지원 Agent System** | AR 반려식물과 AI 대화 시스템을 결합한 HCI 기반 정서 지원 서비스 | AgentRouter, SafetyModerator, Redis + Vector DB 기반 하이브리드 메모리, WebSocket 안정화 |
+| 🤖 **AI Home Server Monitoring Agent** | Prometheus/Loki/RAG 기반 서버 장애 원인 분석 및 대응 가이드 생성 Agent | ReAct 기반 도구 호출, PGVector RAG, Playbook 기반 안전 실행, Discord 승인 워크플로우 |
+| 🖥️ **Home Server & DevOps Platform** | 유휴 노트북 기반 온프레미스 Docker 서버 및 CI/CD 운영 환경 | Ubuntu Server, Docker Compose, Nginx Reverse Proxy, GitHub Actions 배포 자동화 |
 
 <br>
 
-### 📫 Contact
+## 🌿 Main Project: Leafy
+
+AI 정서 지원 서비스의 백엔드와 Agent 파이프라인을 설계했습니다.
+
+- AgentRouter를 통해 공감, 자기성찰, 행동 제안 흐름 분리
+- SafetyModerator를 별도 검토 단계로 구성해 응답 안정성 강화
+- Redis 단기 기억과 Vector DB 장기 기억을 분리한 하이브리드 메모리 구조 설계
+- WebSocket heartbeat, Nginx Upgrade 설정, room-state snapshot으로 연결 안정화
+- Docker, Nginx, GitHub Actions 기반 배포 자동화
+
+[Repository][leafy-repo]
+
+<br>
+
+## 🤖 Main Project: AI Home Server Monitoring Agent
+
+홈서버 장애 알림을 ReAct 기반으로 분석하고, Discord로 원인과 대응 가이드를 제공하는 AI 모니터링 에이전트입니다.
+
+- Alertmanager Webhook 수신 후 비동기 분석 파이프라인 실행
+- Prometheus 메트릭, Loki 로그, PGVector RAG를 조합한 장애 원인 분석
+- Playbook 기반으로 LLM의 임의 운영 변경 제한
+- Discord 승인 워크플로우를 통한 운영 조치 안전성 확보
+- Docker 빌드 파이프라인 최적화
+
+<br>
+
+## 📫 Contact
 
 - **Email:** dyddyd134@naver.com
+- **GitHub:** [github.com/YonghoBae](https://github.com/YonghoBae)
 - **Blog:** [Ohgnoy Blog](https://ohgnoy-digitalgarden.vercel.app/)
+
+<br>
+
+---
+
+[leafy-repo]: https://github.com/innerecho/api
