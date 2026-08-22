@@ -58,5 +58,6 @@
 
 ## 📫 Contact
 
+- **Portfolio:** [프로젝트 상세 (Notion)](https://wealthy-glue-a8d.notion.site/3793bf6b7ea981c798d0d5b193cc87ac)
 - **Email:** dyddyd134@naver.com
 - **Blog:** [ohgnoy-digitalgarden.vercel.app](https://ohgnoy-digitalgarden.vercel.app/)
