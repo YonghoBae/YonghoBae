@@ -22,7 +22,7 @@
 | :--- | :--- | :--- |
 | **사내 LLM Wiki 및 일정 관리** (6인 팀)<br>`코드 비공개 · 사내 GitLab` | 사내 문서를 위키로 변환하고 권한 범위 안에서 답하는 AI 시스템 | 편집 에이전트 런타임·도구, 일정 추출, 챗봇, AI–Spring 조회 계약 |
 | [**AgentTrace**](https://github.com/finalyongoh/agenttrace) | 저장소 변경을 수집해 근거를 찾고 위험·후속 작업을 뽑아내는 LangGraph 분석 파이프라인 (11 노드) | 단독 설계·구현 (138 commits). LLM 없이 규칙으로 흐름을 먼저 검증하고 분석 노드만 교체 가능하게 설계 |
-| **AgentHub** (2인 팀) · [backend](https://github.com/finalyongoh/agenthub-backend) · [frontend](https://github.com/finalyongoh/agenthub-frontend) | AI Agent 오픈소스를 탐색·비교하는 커뮤니티 서비스 | 저장소 수집·동기화, AgentTrace 연동 (온디맨드 트리거·콜백 수신·조회 API·pgvector) |
+| **AgentHub** (2인 팀) · [backend](https://github.com/finalyongoh/agenthub-backend) · [frontend](https://github.com/finalyongoh/agenthub-frontend) · [docs](https://github.com/finalyongoh/docs) | AI Agent 오픈소스를 탐색·비교하는 커뮤니티 서비스 | 저장소 수집·동기화, AgentTrace 연동 (온디맨드 트리거·콜백 수신·조회 API·pgvector). 설계 산출물 11종과 그 검토·재검 하네스 단독 |
 | [**AI Home Server Monitoring Agent**](https://github.com/YonghoBae/monitoring-agent) | Prometheus·Loki·RAG로 장애 원인을 분석해 Discord로 대응 가이드 제공 | ReAct 파이프라인, Playbook 승인 흐름, LLM-as-a-Judge 평가 하네스 |
 | [**Leafy**](https://github.com/InnerEcho/API) (3인 팀) | AR 반려식물과 AI 대화를 결합한 정서 지원 서비스 | 팀장 · 백엔드 전반 · Agent 파이프라인 · WebSocket 안정화 |
 
